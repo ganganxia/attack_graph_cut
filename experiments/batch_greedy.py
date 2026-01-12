@@ -7,8 +7,8 @@ import networkx as nx
 
 # ================= 配置区域 =================
 DATA_DIR = "../data"  # 数据文件夹路径
-OUTPUT_CSV = "../results/greedy_results.csv"  # 结果保存路径
-TARGET_THRESHOLD = 0.2  # 目标阈值
+OUTPUT_CSV = "../results_threshold5/greedy_results.csv"  # 结果保存路径
+TARGET_THRESHOLD = 5  # 目标阈值
 FILE_PATTERN = re.compile(r"^\d+_\d+_(\d+)\.pkl$")  # 匹配文件名的正则
 
 

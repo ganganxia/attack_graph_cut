@@ -7,8 +7,8 @@ import time
 import re
 
 # ================= 配置区域 =================
-DATA_DIR = "../data"  # 数据文件夹路径
-OUTPUT_CSV = "../results/milp_results.csv"  # 结果保存路径
+DATA_DIR = "../data_3"  # 数据文件夹路径
+OUTPUT_CSV = "../results_3/milp_results.csv"  # 结果保存路径
 TARGET_THRESHOLD = 0.2# 目标阈值
 FILE_PATTERN = re.compile(r"^\d+_\d+_(\d+)\.pkl$")  # 文件名匹配正则
 

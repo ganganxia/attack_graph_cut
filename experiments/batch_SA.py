@@ -9,8 +9,8 @@ from numba import cuda
 from numba.cuda.random import create_xoroshiro128p_states, xoroshiro128p_uniform_float32
 
 # ================= 配置区域 =================
-DATA_DIR = "../data_1"  # 数据文件夹路径
-OUTPUT_CSV = "../results_1/sa_gpu_results.csv"  # 结果保存路径
+DATA_DIR = "../data_4"  # 数据文件夹路径
+OUTPUT_CSV = "../results_4/sa_gpu_results.csv"  # 结果保存路径
 TARGET_THRESHOLD = 0.2  # 目标阈值
 FILE_PATTERN = re.compile(r"^\d+_\d+_(\d+)\.pkl$")  # 文件名匹配正则
 

@@ -114,10 +114,10 @@ def generate_random_bag_method_b(num_nodes, num_edges, data_dir="../data"):
 # ==========================================
 if __name__ == "__main__":
     # --- 配置区域 ---
-    N = 50  # 节点数
-    M = 300 # 边数
-    BATCH_SIZE = 50  # <--- 在这里控制一次生成的数量
-    DATA_DIR = "../data_1"
+    N = 100  # 节点数
+    M = 400 # 边数
+    BATCH_SIZE = 20  # <--- 在这里控制一次生成的数量
+    DATA_DIR = "../data_3"
     # ---------------
 
     print(f"开始批量生成任务：目标 {BATCH_SIZE} 个图 (N={N}, M={M})...\n")

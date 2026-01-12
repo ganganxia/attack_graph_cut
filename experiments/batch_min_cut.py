@@ -7,7 +7,7 @@ import re
 
 # ================= 配置区域 =================
 DATA_DIR = "../data"  # 数据文件夹路径
-OUTPUT_CSV = "../results/min_cut_results.csv"  # 结果保存路径
+OUTPUT_CSV = "../results_threshold5/min_cut_results.csv"  # 结果保存路径
 FILE_PATTERN = re.compile(r"^\d+_\d+_(\d+)\.pkl$")  # 文件名匹配正则
 
 
